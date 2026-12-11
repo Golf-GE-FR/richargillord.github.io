@@ -250,6 +250,15 @@
     color:var(--cream);
     text-decoration:none;
     letter-spacing:0.01em;
+    display:flex;
+    align-items:center;
+    gap:0.55rem;
+  }
+  .site-logo img{
+    width:2.3rem;
+    height:2.3rem;
+    border-radius:50%;
+    display:block;
   }
   .site-logo em{
     font-style:normal;
